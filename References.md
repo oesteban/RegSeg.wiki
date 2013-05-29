@@ -1,4 +1,9 @@
 
+### dMRI-dMRI registration
+* http://www.frontiersin.org/Brain_Imaging_Methods/10.3389/fnins.2013.00041/abstract?utm_source=twitterfeed&utm_medium=twitter
+
+
+
 ### Special issues in recognized journals
 
 * TMI, V.26(11) Nov. 2007. [Computational Diffusion MRI](http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=4373331&punumber=42)
